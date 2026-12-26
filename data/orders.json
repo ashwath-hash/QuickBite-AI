@@ -1,0 +1,403 @@
+[
+    {
+        "order_id": 1041,
+        "customer": "Neha",
+        "restaurant": "Bistro Express",
+        "items": [
+            "Veg Club Sandwich",
+            "Cold Coffee"
+        ],
+        "amount": 260,
+        "status": "Delivered",
+        "eta": "Delivered",
+        "delivery_partner": "Sanjay"
+    },
+    {
+        "order_id": 1042,
+        "customer": "Rahul",
+        "restaurant": "Spice Kitchen",
+        "items": [
+            "Chicken Biryani",
+            "Raita"
+        ],
+        "amount": 280,
+        "status": "Out for delivery",
+        "eta": "15 minutes",
+        "delivery_partner": "Arjun"
+    },
+    {
+        "order_id": 1043,
+        "customer": "Meera",
+        "restaurant": "Udupi Palace",
+        "items": [
+            "Masala Dosa",
+            "Filter Coffee"
+        ],
+        "amount": 190,
+        "status": "Preparing",
+        "eta": "30 minutes",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1044,
+        "customer": "Vikram",
+        "restaurant": "Biryani Blues",
+        "items": [
+            "Hyderabadi Mutton Biryani",
+            "Mirchi Ka Salan"
+        ],
+        "amount": 480,
+        "status": "Delayed",
+        "eta": "25 minutes (delayed due to heavy traffic)",
+        "delivery_partner": "Suresh"
+    },
+    {
+        "order_id": 1045,
+        "customer": "Ananya",
+        "restaurant": "Tandoor Tales",
+        "items": [
+            "Paneer Butter Masala",
+            "Garlic Naan",
+            "Jeera Rice"
+        ],
+        "amount": 360,
+        "status": "Out for delivery",
+        "eta": "10 minutes",
+        "delivery_partner": "Kiran"
+    },
+    {
+        "order_id": 1046,
+        "customer": "Karthik",
+        "restaurant": "Coastal Curry",
+        "items": [
+            "Mangalorean Fish Curry",
+            "Neer Dosa"
+        ],
+        "amount": 420,
+        "status": "Picked up",
+        "eta": "20 minutes",
+        "delivery_partner": "Ramesh"
+    },
+    {
+        "order_id": 1047,
+        "customer": "Sneha",
+        "restaurant": "Dosa Corner",
+        "items": [
+            "Ghee Roast Dosa",
+            "Medu Vada"
+        ],
+        "amount": 210,
+        "status": "Order Confirmed",
+        "eta": "35 minutes",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1048,
+        "customer": "Rohan",
+        "restaurant": "Pizza Hub",
+        "items": [
+            "Margherita Pizza",
+            "Garlic Bread",
+            "Cola"
+        ],
+        "amount": 560,
+        "status": "Out for delivery",
+        "eta": "12 minutes",
+        "delivery_partner": "Deepak"
+    },
+    {
+        "order_id": 1049,
+        "customer": "Priya",
+        "restaurant": "Chaat Bazaar",
+        "items": [
+            "Pani Puri",
+            "Pav Bhaji"
+        ],
+        "amount": 180,
+        "status": "Cancelled",
+        "eta": "N/A",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1050,
+        "customer": "Amit",
+        "restaurant": "Punjabi Rasoi",
+        "items": [
+            "Dal Makhani",
+            "Butter Naan",
+            "Sweet Lassi"
+        ],
+        "amount": 390,
+        "status": "Delivered",
+        "eta": "Delivered",
+        "delivery_partner": "Manoj"
+    },
+    {
+        "order_id": 1051,
+        "customer": "Divya",
+        "restaurant": "Wok & Roll",
+        "items": [
+            "Veg Hakka Noodles",
+            "Gobi Manchurian"
+        ],
+        "amount": 310,
+        "status": "Out for delivery",
+        "eta": "8 minutes",
+        "delivery_partner": "Harish"
+    },
+    {
+        "order_id": 1052,
+        "customer": "Siddharth",
+        "restaurant": "Burger Barn",
+        "items": [
+            "Crispy Chicken Burger",
+            "Peri Peri Fries",
+            "Chocolate Shake"
+        ],
+        "amount": 450,
+        "status": "Picked up",
+        "eta": "18 minutes",
+        "delivery_partner": "Naveen"
+    },
+    {
+        "order_id": 1053,
+        "customer": "Kavya",
+        "restaurant": "South Spice",
+        "items": [
+            "Idli Sambar",
+            "Rava Kesari"
+        ],
+        "amount": 150,
+        "status": "Delivered",
+        "eta": "Delivered",
+        "delivery_partner": "Prakash"
+    },
+    {
+        "order_id": 1054,
+        "customer": "Aravind",
+        "restaurant": "Kebab Factory",
+        "items": [
+            "Chicken Tikka Platter",
+            "Rumali Roti",
+            "Mint Chutney"
+        ],
+        "amount": 640,
+        "status": "Preparing",
+        "eta": "28 minutes",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1055,
+        "customer": "Pooja",
+        "restaurant": "Green Bowl",
+        "items": [
+            "Quinoa Avocado Salad",
+            "Fresh Orange Juice"
+        ],
+        "amount": 370,
+        "status": "Out for delivery",
+        "eta": "14 minutes",
+        "delivery_partner": "Vinay"
+    },
+    {
+        "order_id": 1056,
+        "customer": "Nikhil",
+        "restaurant": "Royal Feast",
+        "items": [
+            "Family Biryani Bucket",
+            "Chicken 65",
+            "Gulab Jamun"
+        ],
+        "amount": 1150,
+        "status": "Delayed",
+        "eta": "35 minutes (delayed due to heavy rain)",
+        "delivery_partner": "Mahesh"
+    },
+    {
+        "order_id": 1057,
+        "customer": "Shreya",
+        "restaurant": "Sweet Tooth Bakery",
+        "items": [
+            "Belgian Chocolate Truffle Cake (500g)",
+            "Blueberry Muffin"
+        ],
+        "amount": 620,
+        "status": "Picked up",
+        "eta": "16 minutes",
+        "delivery_partner": "Lokesh"
+    },
+    {
+        "order_id": 1058,
+        "customer": "Varun",
+        "restaurant": "Momo Junction",
+        "items": [
+            "Steamed Chicken Momos",
+            "Tandoori Paneer Momos"
+        ],
+        "amount": 290,
+        "status": "Out for delivery",
+        "eta": "7 minutes",
+        "delivery_partner": "Ravi"
+    },
+    {
+        "order_id": 1059,
+        "customer": "Lakshmi",
+        "restaurant": "Andhra Ruchulu",
+        "items": [
+            "Andhra Veg Meals",
+            "Gongura Pappu"
+        ],
+        "amount": 240,
+        "status": "Delivered",
+        "eta": "Delivered",
+        "delivery_partner": "Santosh"
+    },
+    {
+        "order_id": 1060,
+        "customer": "Deepak",
+        "restaurant": "Roll Express",
+        "items": [
+            "Double Egg Chicken Roll",
+            "Masala Soda"
+        ],
+        "amount": 220,
+        "status": "Order Confirmed",
+        "eta": "32 minutes",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1061,
+        "customer": "Aishwarya",
+        "restaurant": "Pasta Street",
+        "items": [
+            "Penne Alfredo",
+            "Bruschetta",
+            "Iced Tea"
+        ],
+        "amount": 540,
+        "status": "Out for delivery",
+        "eta": "11 minutes",
+        "delivery_partner": "Ganesh"
+    },
+    {
+        "order_id": 1062,
+        "customer": "Manish",
+        "restaurant": "Spice Kitchen",
+        "items": [
+            "Butter Chicken",
+            "Tandoori Roti",
+            "Onion Salad"
+        ],
+        "amount": 430,
+        "status": "Delayed",
+        "eta": "22 minutes (restaurant prep delay)",
+        "delivery_partner": "Arjun"
+    },
+    {
+        "order_id": 1063,
+        "customer": "Ritu",
+        "restaurant": "Chai Point",
+        "items": [
+            "Ginger Chai Flask",
+            "Bun Maska",
+            "Samosa"
+        ],
+        "amount": 270,
+        "status": "Delivered",
+        "eta": "Delivered",
+        "delivery_partner": "Pavan"
+    },
+    {
+        "order_id": 1064,
+        "customer": "Sandeep",
+        "restaurant": "Taco Fiesta",
+        "items": [
+            "Loaded Nachos",
+            "Chicken Burrito Bowl"
+        ],
+        "amount": 490,
+        "status": "Picked up",
+        "eta": "19 minutes",
+        "delivery_partner": "Dinesh"
+    },
+    {
+        "order_id": 1065,
+        "customer": "Bhavna",
+        "restaurant": "Udupi Palace",
+        "items": [
+            "Bisi Bele Bath",
+            "Curd Rice",
+            "Badam Milk"
+        ],
+        "amount": 250,
+        "status": "Out for delivery",
+        "eta": "9 minutes",
+        "delivery_partner": "Kiran"
+    },
+    {
+        "order_id": 1066,
+        "customer": "Gaurav",
+        "restaurant": "Pizza Hub",
+        "items": [
+            "Farmhouse Pizza",
+            "Cheesy Dip",
+            "Choco Lava Cake"
+        ],
+        "amount": 680,
+        "status": "Preparing",
+        "eta": "26 minutes",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1067,
+        "customer": "Nandini",
+        "restaurant": "Malabar Cafe",
+        "items": [
+            "Malabar Parotta",
+            "Chicken Stew"
+        ],
+        "amount": 340,
+        "status": "Cancelled",
+        "eta": "N/A",
+        "delivery_partner": null
+    },
+    {
+        "order_id": 1068,
+        "customer": "Kunal",
+        "restaurant": "Sushi House",
+        "items": [
+            "California Roll",
+            "Veg Ramen Bowl"
+        ],
+        "amount": 890,
+        "status": "Out for delivery",
+        "eta": "17 minutes",
+        "delivery_partner": "Suresh"
+    },
+    {
+        "order_id": 1069,
+        "customer": "Tanvi",
+        "restaurant": "Biryani Blues",
+        "items": [
+            "Paneer Biryani",
+            "Boondi Raita"
+        ],
+        "amount": 320,
+        "status": "Picked up",
+        "eta": "13 minutes",
+        "delivery_partner": "Ramesh"
+    },
+    {
+        "order_id": 1070,
+        "customer": "Harsh",
+        "restaurant": "Tandoor Tales",
+        "items": [
+            "Veg Thali",
+            "Masala Chaas"
+        ],
+        "amount": 230,
+        "status": "Delivered",
+        "eta": "Delivered",
+        "delivery_partner": "Manoj"
+    }
+]
